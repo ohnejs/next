@@ -14,8 +14,8 @@ importers:
         specifier: 0.4.0
         version: 0.4.0
       '@ohnejs/cms':
-        specifier: 0.7.2
-        version: 0.7.2(ohnejs@0.10.1)
+        specifier: 0.7.3
+        version: 0.7.3(ohnejs@0.11.0)
       '@types/node':
         specifier: 26.0.0
         version: 26.0.0
@@ -29,8 +29,8 @@ importers:
         specifier: 16.4.6
         version: 16.4.6(@types/node@26.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       ohnejs:
-        specifier: 0.10.1
-        version: 0.10.1
+        specifier: 0.11.0
+        version: 0.11.0
       oxfmt:
         specifier: 0.74.0
         version: 0.74.0
@@ -558,11 +558,11 @@ packages:
     resolution: {integrity: sha512-4vgN1PAKpk3nps+uVuRfPvfYg95x4Mq7rQZG/DTHqcWNPjvDB6OBo1Lg8BDfLenjY66csMxGug2Gh+vxPynnRA==}
     engines: {node: '>=20.0.0'}
 
-  '@ohnejs/cms@0.7.2':
-    resolution: {integrity: sha512-CaowMQeYboTsxHcCuY9zRAmSYu1N828W6arlrSvIEyU+h03ZIFdi/W2Wclvfhimw4GYVt864wPN6sexXLSpAJA==}
+  '@ohnejs/cms@0.7.3':
+    resolution: {integrity: sha512-W3mGah0ECo6N17sfasEqWPTuGSO9HMUg/wpI+ATi8pcs54V79CwSyA+cWtF7hbbwC6tVJMYF0/IKKhpUIXM0cA==}
     engines: {node: '>=26.0.0'}
     peerDependencies:
-      ohnejs: '>=0.8.0 <0.11.0-0'
+      ohnejs: '>=0.8.0 <0.12.0-0'
 
   '@ohnejs/next@file:':
     resolution: {directory: '', type: directory}
@@ -1027,8 +1027,8 @@ packages:
       sass:
         optional: true
 
-  ohnejs@0.10.1:
-    resolution: {integrity: sha512-mZoDHm4SgBSQlCMmZ5NyFwa7LqLFNSBnoJI+20RU0aUt+06wUKeprOIusuJyEl9jUjQz8QocIq45eGtGZkE5lg==}
+  ohnejs@0.11.0:
+    resolution: {integrity: sha512-9aIOd6i4cbgVv4w6Z85VnLt/xbGDUqBkrRgHzPpYGcJp7x2InZ88zFh1/42sEx0VBPWecwabXAvznS9mPmKipg==}
     engines: {node: '>=26.0.0'}
     hasBin: true
 
@@ -1413,9 +1413,9 @@ snapshots:
 
   '@ohnejs/client@0.4.0': {}
 
-  '@ohnejs/cms@0.7.2(ohnejs@0.10.1)':
+  '@ohnejs/cms@0.7.3(ohnejs@0.11.0)':
     dependencies:
-      ohnejs: 0.10.1
+      ohnejs: 0.11.0
 
   '@ohnejs/next@file:(@ohnejs/client@0.4.0)(@types/react@19.0.14)(next@16.0.0(@types/react@19.0.14)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react@19.0.0)':
     dependencies:
@@ -1685,7 +1685,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  ohnejs@0.10.1: {}
+  ohnejs@0.11.0: {}
 
   oxfmt@0.74.0:
     dependencies:
